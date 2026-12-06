@@ -12,6 +12,10 @@ All notable changes to Freehand are recorded here. The format follows
   changed the same lines, nothing is restored until you choose **Revert anyway**, and **Put them back** (the next
   `/undo` in the terminal) restores your version afterwards. The terminal now records each turn's end as the browser
   does, so it gets the same protection.
+- Copying a selection with the mouse in the terminal keeps the text as it was written: lines wrapped to fit the
+  terminal's width are joined again, and your own messages are copied without the indent beside them. The
+  selection now includes the character the drag ends on, and the highlight covers only the text that is copied
+  (#217).
 
 ## [0.1.3] - 2026-12-06
 
